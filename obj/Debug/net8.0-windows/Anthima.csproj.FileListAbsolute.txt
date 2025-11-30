@@ -1,0 +1,292 @@
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.Dashbord.resources
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.Form1.resources
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.Properties.Resources.resources
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.GenerateResource.cache
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Anthima.exe
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Anthima.deps.json
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Anthima.runtimeconfig.json
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\refint\Anthima.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\ref\Anthima.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.AssemblyReference.cache
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.Up2Date
+C:\Users\USER\OneDrive\Documents\ide\Anthima\Anthima\obj\Debug\net8.0-windows\Anthima.Inventorycs.resources
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.exe
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.deps.json
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.runtimeconfig.json
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.AssemblyReference.cache
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Dashbord.resources
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Form1.resources
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Inventorycs.resources
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Properties.Resources.resources
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.GenerateResource.cache
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.Up2Date
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\refint\Anthima.dll
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Documents\ide\C# project HMS\Anthima\obj\Debug\net8.0-windows\ref\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.exe
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.deps.json
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.runtimeconfig.json
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.AssemblyReference.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Dashbord.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Form1.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Inventorycs.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.Properties.Resources.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.GenerateResource.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.csproj.Up2Date
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\refint\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\Anthima.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\Anthima\obj\Debug\net8.0-windows\ref\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Anthima.exe
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Anthima.deps.json
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Anthima.runtimeconfig.json
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.csproj.AssemblyReference.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.Dashbord.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.Form1.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.Inventorycs.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.Properties.Resources.resources
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.csproj.GenerateResource.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.csproj.Up2Date
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\refint\Anthima.dll
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.pdb
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\Anthima.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Documents\C# FINAL\C# project HMS\HMS\obj\Debug\net8.0-windows\ref\Anthima.dll
